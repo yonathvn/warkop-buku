@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="220" height="80" viewBox="0 0 220 80">
-  <rect width="220" height="80" fill="none"/>
-  <circle cx="34" cy="40" r="26" fill="#8B5E34" stroke="#F3EAD8" stroke-width="2"/>
-  <text x="34" y="49" font-family="Georgia, serif" font-size="26" fill="#F3EAD8" text-anchor="middle" font-weight="bold">W</text>
-  <text x="70" y="36" font-family="Georgia, serif" font-size="24" fill="#2E2118" font-weight="bold">Warkop</text>
-  <text x="70" y="60" font-family="Georgia, serif" font-size="24" fill="#8B5E34" font-weight="bold" font-style="italic">Baca</text>
-</svg>
